@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Hey, I'm Tatsuya 👋
+# Hey, I'm (Maybe) STRIXWOLF 👋
 
 **Electrical Engineering Student · Technology Enthusiast**
 
