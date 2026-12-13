@@ -4,7 +4,7 @@
 
 # Hey, I'm Tatsuya 👋
 
-**Electrical Engineering · Technology Enthusiast**
+**Electrical Engineering Student · Technology Enthusiast**
 
 Curious about how things work — from the physical world of electronics to the systems that power modern computing.
 
@@ -14,7 +14,7 @@ Curious about how things work — from the physical world of electronics to the 
 
 ### About
 
-- 🎓 Interested in Electrical Engineering and the broader world of computing.
+- 🎓 Currently studying Electrical Engineering.
 - 🖥️ I enjoy exploring computer hardware and understanding what happens beneath the surface.
 - ⚙️ Drawn to system architecture, engineering problem-solving, and well-designed technology.
 - 📚 Always learning, experimenting, and following questions wherever they lead.
@@ -26,11 +26,3 @@ Curious about how things work — from the physical world of electronics to the 
 - Operating principles of computers
 - Systems engineering
 - Technology and open-source culture
-
----
-
-<div align="center">
-
-*Understand the fundamentals. Build with purpose. Keep learning.*
-
-</div>
